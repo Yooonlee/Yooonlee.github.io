@@ -139,6 +139,46 @@ redirect_from:
 
     <hr>
 
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <div class="publications">
+        <ol class="bibliography">
+          <li class="publication-entry">
+            <div class="publication-row">
+              <div class="publication-media">
+                <img src="{{ '/images/project_etri.jpg' | relative_url }}" alt="Hierarchical omni-modal video graph with scene- and event-level captions" loading="lazy">
+                <span class="venue-badge">ETRI</span>
+              </div>
+              <div class="publication-details">
+                <h3 class="paper-title">Multimodal AI-based Analysis and Summarization of Key Media Information</h3>
+                <p class="paper-venue"><em>Jul. 2025 – Nov. 2025</em></p>
+                <p class="paper-authors">Funded by Electronics and Telecommunications Research Institute (ETRI)</p>
+                <p class="paper-summary">Integrated video, audio, and speech along the timeline to structure a video hierarchically into scene- and event-level units with a multimodal caption for each node, and built a retrieval system that returns a subgraph of only the segments semantically matching a user's keyword or sentence query.</p>
+              </div>
+            </div>
+          </li>
+
+          <li class="publication-entry">
+            <div class="publication-row">
+              <div class="publication-media">
+                <img src="{{ '/images/project_motie.jpg' | relative_url }}" alt="Digital medical device software overview" loading="lazy">
+                <span class="venue-badge">MOTIE</span>
+              </div>
+              <div class="publication-details">
+                <h3 class="paper-title">Multimodal AI for Depression and Anxiety Assessment from Counseling Conversations</h3>
+                <p class="paper-venue"><em>Apr. 2025 – Jun. 2027</em></p>
+                <p class="paper-authors">Funded by Ministry of Trade, Industry and Energy (MOTIE) / Korea Planning &amp; Evaluation Institute of Industrial Technology (KEIT)</p>
+                <p class="paper-summary">Predicts the severity of depression and anxiety from counseling conversations together with multimodal signals such as speech and video. An LLM extracts symptom-related information, and scale-specific classifiers aggregate it to predict PHQ-9 and GAD-7 score ranges.</p>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <hr>
+
     <section id="background">
       <h2>Background</h2>
 
