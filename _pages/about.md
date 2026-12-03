@@ -53,6 +53,7 @@ redirect_from:
       <h2>News</h2>
       <div class="news-timeline">
         <div class="timeline-year"><span>2026</span></div>
+        <div class="news-item"><span class="news-month">Dec</span> <strong>Deferred Audio Pruning with Local Audio-Visual Dynamics for Omni-Modal Token Compression (A-PACK)</strong> is accepted to <span class="text-accent">AAAI 2027</span>.</div>
         <div class="news-item"><span class="news-month">Aug</span> <strong>Spatio-Temporal Audio Language Modeling for Dynamic Sound Sources</strong> is accepted to <span class="text-accent">EMNLP 2026 Main Conference</span>.</div>
         <div class="news-item"><span class="news-month">Jun</span> <strong>Hierarchical Multimodal Memory for Training-Free Video Moment Retrieval</strong> will appear at <span class="text-accent">RespMultimodal’26, a KDD 2026 Workshop</span>.</div>
       </div>
@@ -65,6 +66,49 @@ redirect_from:
 
       <div class="publications">
         <ol class="bibliography">
+          <li class="publication-entry">
+            <div class="tagline-row"><span class="pub-tagline">🔎 Can audio-visual dynamics identify the tokens an Omni-LLM should preserve?</span></div>
+            <div class="publication-row">
+              <div class="publication-media">
+                <a class="publication-image-link" href="https://aim-skku.github.io/A-PACK/" target="_blank" rel="noopener noreferrer" aria-label="Open the A-PACK project page">
+                  <img src="{{ '/images/publications/a-pack-teaser.png' | relative_url }}" alt="A-PACK deferred audio pruning and local audio-visual dynamics overview" loading="lazy">
+                </a>
+                <span class="venue-badge">AAAI</span>
+              </div>
+              <div class="publication-details">
+                <h3 class="paper-title"><a href="https://aim-skku.github.io/A-PACK/" target="_blank" rel="noopener noreferrer">Deferred Audio Pruning with Local Audio-Visual Dynamics for Omni-Modal Token Compression</a></h3>
+                <p class="paper-authors"><span class="author-highlight"><strong>Kyeongyoon Lee</strong></span>, Hongyeob Kim, Youngeun Kim, Sungeun Hong</p>
+                <p class="paper-venue"><em>AAAI Conference on Artificial Intelligence <strong>(AAAI)</strong>, 2027.</em></p>
+                <p class="paper-summary"><strong>TL;DR</strong> A training-free, two-stage framework that keeps audio before the LLM, compresses video with local audio-visual dynamics, and prunes low-relevance audio and video tokens inside the LLM.</p>
+                <div class="paper-links">
+                  <a href="https://aim-skku.github.io/A-PACK/" target="_blank" rel="noopener noreferrer">Project Page</a>
+                  <a href="https://arxiv.org/abs/2608.08794" target="_blank" rel="noopener noreferrer">arXiv</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="publication-entry">
+            <div class="tagline-row"><span class="pub-tagline">🔎 Can one question-conditioned scan find audio-visual evidence that lies far apart in time?</span></div>
+            <div class="publication-row">
+              <div class="publication-media">
+                <a class="publication-image-link" href="https://aim-skku.github.io/OmniMAC/" target="_blank" rel="noopener noreferrer" aria-label="Open the OmniMAC project page">
+                  <img src="{{ '/images/publications/omnimac-overview.png' | relative_url }}" alt="OmniMAC overview: question-conditioned state-space scanning over interleaved audio-visual tokens" loading="lazy">
+                </a>
+                <span class="venue-badge">arXiv</span>
+              </div>
+              <div class="publication-details">
+                <h3 class="paper-title"><a href="https://aim-skku.github.io/OmniMAC/" target="_blank" rel="noopener noreferrer">OmniMAC: Query-Conditioned State-Space Scanning for Omnimodal Token Compression</a></h3>
+                <p class="paper-authors"><span class="author-highlight"><strong>Kyeongyoon Lee</strong></span>, Soyun Choi, Jaehyuk Yeon, Aecheon Jung, Josep Marques, Youngeun Kim, Sungeun Hong</p>
+                <p class="paper-venue"><em>arXiv preprint, 2026.</em></p>
+                <p class="paper-summary"><strong>TL;DR</strong> Compresses audio-visual tokens before the LLM with one question-conditioned selective state-space scan over the interleaved stream, scoring tokens by relevance to the question without distance decay.</p>
+                <div class="paper-links">
+                  <a href="https://aim-skku.github.io/OmniMAC/" target="_blank" rel="noopener noreferrer">Project Page</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
           <li class="publication-entry">
             <div class="tagline-row"><span class="pub-tagline">🔎 How can language models understand moving sound sources across space and time?</span></div>
             <div class="publication-row">
@@ -80,27 +124,6 @@ redirect_from:
                 <p class="paper-venue"><em>Empirical Methods in Natural Language Processing <strong>(EMNLP)</strong>, 2026. Main Conference.</em></p>
                 <div class="paper-links">
                   <a href="https://openreview.net/forum?id=zUbZRx1YeP" target="_blank" rel="noopener noreferrer">OpenReview</a>
-                </div>
-              </div>
-            </div>
-          </li>
-
-          <li class="publication-entry">
-            <div class="tagline-row"><span class="pub-tagline">🔎 Can audio-visual dynamics identify the tokens an Omni-LLM should preserve?</span></div>
-            <div class="publication-row">
-              <div class="publication-media">
-                <a class="publication-image-link" href="https://arxiv.org/abs/2608.08794" target="_blank" rel="noopener noreferrer" aria-label="Open Deferred Audio Pruning with Local Audio-Visual Dynamics for Omni-LLMs on arXiv">
-                  <img src="{{ '/images/publications/a-pack-teaser.png' | relative_url }}" alt="A-PACK deferred audio pruning and local audio-visual dynamics overview" loading="lazy">
-                </a>
-                <span class="venue-badge">arXiv</span>
-              </div>
-              <div class="publication-details">
-                <h3 class="paper-title"><a href="https://arxiv.org/abs/2608.08794" target="_blank" rel="noopener noreferrer">Deferred Audio Pruning with Local Audio-Visual Dynamics for Omni-LLMs</a></h3>
-                <p class="paper-authors"><span class="author-highlight"><strong>Kyeongyoon Lee</strong></span>, Hongyeob Kim, Youngeun Kim, Sungeun Hong</p>
-                <p class="paper-venue"><em>arXiv preprint, 2026.</em></p>
-                <p class="paper-summary"><strong>TL;DR</strong> A two-stage, training-free framework that preserves information-dense audio before the LLM, compresses video with local audio-visual dynamics, and prunes low-relevance multimodal tokens after query-conditioned interactions emerge.</p>
-                <div class="paper-links">
-                  <a href="https://arxiv.org/abs/2608.08794" target="_blank" rel="noopener noreferrer">PDF</a>
                 </div>
               </div>
             </div>
