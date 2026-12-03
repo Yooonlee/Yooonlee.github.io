@@ -67,7 +67,7 @@ redirect_from:
       <div class="publications">
         <ol class="bibliography">
           <li class="publication-entry">
-            <div class="tagline-row"><span class="pub-tagline">🔎 Can audio-visual dynamics identify the tokens an Omni-LLM should preserve?</span></div>
+            <div class="tagline-row"><span class="pub-tagline">🔎 When should an Omni-LLM prune audio tokens: before or after it reads the question?</span></div>
             <div class="publication-row">
               <div class="publication-media">
                 <a class="publication-image-link" href="https://aim-skku.github.io/A-PACK/" target="_blank" rel="noopener noreferrer" aria-label="Open the A-PACK project page">
