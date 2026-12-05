@@ -98,7 +98,7 @@ redirect_from:
                 <span class="venue-badge">arXiv</span>
               </div>
               <div class="publication-details">
-                <h3 class="paper-title"><a href="https://aim-skku.github.io/OmniMAC/" target="_blank" rel="noopener noreferrer">Extreme Omnimodal Video Token Reduction via State-Space Scanning</a></h3>
+                <h3 class="paper-title"><a href="https://aim-skku.github.io/OmniMAC/" target="_blank" rel="noopener noreferrer">Extreme Omnimodal Video Token Reduction via<br>State-Space Scanning</a></h3>
                 <p class="paper-authors"><span class="author-highlight"><strong>Kyeongyoon Lee</strong></span>, Soyun Choi, Jaehyuk Yeon, Aecheon Jung, Josep Marques, Youngeun Kim, Sungeun Hong</p>
                 <p class="paper-venue"><em>arXiv preprint, 2026.</em></p>
                 <p class="paper-summary"><strong>TL;DR</strong> Compresses audio-visual tokens before the LLM with one question-conditioned selective state-space scan over the interleaved stream, scoring tokens by relevance to the question without distance decay.</p>
