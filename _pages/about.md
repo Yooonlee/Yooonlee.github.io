@@ -18,6 +18,7 @@ redirect_from:
 
     <div class="profile-identity">
       <h1>Kyeongyoon Lee</h1>
+      <p class="profile-tagline">Efficient multimodal AI · Token reduction</p>
       <p class="profile-position">M.S. Student</p>
       <p class="profile-affiliation">AIM Lab, SKKU</p>
       <p class="profile-location">Seoul, South Korea</p>
@@ -52,9 +53,18 @@ redirect_from:
       <div class="research-focus">
         <p class="research-statement">I study efficient multimodal models for long and dynamic real-world contexts.</p>
         <ul class="research-topics">
-          <li><strong>Multimodal Models</strong> <span>joint reasoning across audio, vision, and language.</span></li>
-          <li><strong>Token Compression</strong> <span>reducing computation and memory while preserving useful evidence.</span></li>
-          <li><strong>Video Understanding</strong> <span>temporal representations and memory mechanisms.</span></li>
+          <li class="topic-sky">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h2l2.2-5 3.2 10 3.2-10 2.2 5H21"/></svg>
+            <strong>Multimodal Models</strong> <span>joint reasoning across audio, vision, and language.</span>
+          </li>
+          <li class="topic-lavender">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v4H5zM7 11h10v4H7zM9 17h6v3H9z"/></svg>
+            <strong>Token Compression</strong> <span>reducing computation and memory while preserving useful evidence.</span>
+          </li>
+          <li class="topic-mint">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg>
+            <strong>Video Understanding</strong> <span>temporal representations and memory mechanisms.</span>
+          </li>
         </ul>
       </div>
     </section>
@@ -64,7 +74,7 @@ redirect_from:
       <div class="news-list">
         <div class="news-item">
           <time datetime="2026-12">2026 Dec</time>
-          <p><strong>Deferred Audio Pruning with Local Audio-Visual Dynamics for Omni-Modal Token Compression (A-PACK)</strong> is accepted to <span class="news-pill status-badge status-badge--accepted">AAAI 2027</span>.</p>
+          <p><span class="news-new">NEW</span> <strong>Deferred Audio Pruning with Local Audio-Visual Dynamics for Omni-Modal Token Compression (A-PACK)</strong> is accepted to <span class="news-pill status-badge status-badge--accepted">AAAI 2027</span>.</p>
         </div>
         <div class="news-item">
           <time datetime="2026-08">2026 Aug</time>
@@ -91,8 +101,9 @@ redirect_from:
       <ol class="bibliography">
         <li class="publication-entry publication-entry--first-author" data-role="first" data-status="preprint">
           <div class="publication-row">
-            <button type="button" class="publication-media" data-zoom-caption="OmniMAC: question-conditioned state-space scanning over interleaved audio-visual tokens." aria-label="Enlarge the OmniMAC overview figure">
+            <button type="button" class="publication-media publication-media--omnimac" data-zoom-caption="OmniMAC: question-conditioned state-space scanning over interleaved audio-visual tokens." aria-label="Enlarge the OmniMAC overview figure">
               <img src="{{ '/images/publications/omnimac-overview.png' | relative_url }}" alt="OmniMAC overview with question-conditioned state-space scanning over interleaved audio-visual tokens" loading="lazy">
+              <img class="figure-mascot" src="{{ '/images/publications/omnimac-mascot.webp' | relative_url }}" alt="" width="44" height="44" loading="lazy">
               <span class="zoom-hint" aria-hidden="true">Click to zoom</span>
             </button>
             <div class="publication-details">
@@ -105,7 +116,7 @@ redirect_from:
               <p class="paper-question">Q: Can one question-conditioned scan find audio-visual evidence that lies far apart in time?</p>
               <p class="paper-summary"><strong>TL;DR</strong> Compresses audio-visual tokens before the LLM with one question-conditioned selective state-space scan over the interleaved stream, scoring tokens by relevance to the question without distance decay.</p>
               <div class="paper-links">
-                <a href="https://aim-skku.github.io/OmniMAC/" target="_blank" rel="noopener noreferrer">Project Page</a>
+                <a href="https://aim-skku.github.io/OmniMAC/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M13 11l6-6M19 13v6H5V5h6"/></svg>Project Page</a>
               </div>
             </div>
           </div>
@@ -127,8 +138,8 @@ redirect_from:
               <p class="paper-question">Q: When should an Omni-LLM prune audio tokens: before or after it reads the question?</p>
               <p class="paper-summary"><strong>TL;DR</strong> A training-free, two-stage framework that keeps audio before the LLM, compresses video with local audio-visual dynamics, and prunes low-relevance audio and video tokens inside the LLM.</p>
               <div class="paper-links">
-                <a href="https://aim-skku.github.io/A-PACK/" target="_blank" rel="noopener noreferrer">Project Page</a>
-                <a href="https://arxiv.org/abs/2608.08794" target="_blank" rel="noopener noreferrer">arXiv</a>
+                <a href="https://aim-skku.github.io/A-PACK/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M13 11l6-6M19 13v6H5V5h6"/></svg>Project Page</a>
+                <a href="https://arxiv.org/abs/2608.08794" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v5h5M10 13h5M10 17h5"/></svg>arXiv</a>
               </div>
             </div>
           </div>
@@ -142,14 +153,14 @@ redirect_from:
             </button>
             <div class="publication-details">
               <div class="badge-strip">
-                <span class="status-badge status-badge--accepted"><span class="status-dot" aria-hidden="true"></span>EMNLP 2026 · Main Conference</span>
+                <span class="status-badge status-badge--accepted status-badge--main"><span class="status-dot" aria-hidden="true"></span>EMNLP 2026 · Main Conference</span>
               </div>
               <h3 class="paper-title"><a href="https://openreview.net/forum?id=zUbZRx1YeP" target="_blank" rel="noopener noreferrer">Spatio-Temporal Audio Language Modeling for Dynamic Sound Sources</a></h3>
               <p class="paper-authors">Oh Hyun-Bin, Kazuki Shimada, Yuhta Takida, Kim Sung-Bin, Toshimitsu Uesaka, Takashi Shibuya, <strong class="author-self">Kyeongyoon Lee</strong>, Tae-Hyun Oh, Yuki Mitsufuji</p>
               <p class="paper-question">Q: How can language models understand moving sound sources across space and time?</p>
               <p class="paper-summary"><strong>TL;DR</strong> Couples a spatio-temporal audio encoder with an LLM to reason over dynamic, moving sound sources in 3D acoustic scenes.</p>
               <div class="paper-links">
-                <a href="https://openreview.net/forum?id=zUbZRx1YeP" target="_blank" rel="noopener noreferrer">OpenReview</a>
+                <a href="https://openreview.net/forum?id=zUbZRx1YeP" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v12H8l-4 3zM8 9h8M8 13h5"/></svg>OpenReview</a>
               </div>
             </div>
           </div>
@@ -171,7 +182,7 @@ redirect_from:
               <p class="paper-question">Q: Can reusable multimodal memory retrieve precise moments without training?</p>
               <p class="paper-summary"><strong>TL;DR</strong> Builds reusable hierarchical memory from visual captions and ASR, then uses query-aware proposals and multimodal re-ranking to retrieve precise video moments without training.</p>
               <div class="paper-links">
-                <a href="{{ '/files/publications/hierarchical-multimodal-memory-kdd2026.pdf' | relative_url }}">PDF</a>
+                <a href="{{ '/files/publications/hierarchical-multimodal-memory-kdd2026.pdf' | relative_url }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v5h5M10 13h5M10 17h5"/></svg>PDF</a>
               </div>
             </div>
           </div>
