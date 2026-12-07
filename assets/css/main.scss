@@ -128,7 +128,7 @@ html {
     #main {
         box-sizing: border-box;
         width: 100%;
-        max-width: 1028px;
+        max-width: 984px;
         margin: 0 auto;
         padding: 0 24px;
         animation: none;
@@ -208,101 +208,82 @@ html {
     }
 }
 
-.reference-wrapper {
+.page__content .profile-header {
     display: grid;
-    width: 100%;
-    max-width: 980px;
-    margin: 0 auto;
-    grid-template-columns: 220px minmax(0, 704px);
-    gap: 56px;
-}
-
-.profile-header {
-    position: sticky;
-    top: 56px;
-    width: 220px;
-    padding-top: 38px;
-    align-self: start;
-    text-align: center;
+    grid-template-columns: 192px minmax(0, 1fr);
+    grid-template-areas: "photo identity" "photo intro" "photo socials";
+    column-gap: 36px;
+    padding: 44px 0 34px;
+    border-bottom: 1px solid #d9e3ed;
+    scroll-margin-top: 56px;
 
     h1 {
-        margin: 4px 0 14px;
+        margin: 0 0 7px;
         padding: 0;
-        color: #0f172a;
-        font-size: 21px;
+        color: #102844;
+        font-size: clamp(30px, 4vw, 44px);
         font-weight: 700;
-        line-height: 1.2;
-        letter-spacing: -.02em;
+        line-height: 1.1;
+        letter-spacing: -.045em;
+    }
+
+    .profile-position {
+        margin: 0;
+        color: #194c84;
+        font-weight: 600;
+        line-height: 1.5;
+    }
+
+    .profile-location {
+        margin: 3px 0 0;
+        color: #526477;
+        font-size: 13px;
+    }
+
+    .profile-intro {
+        grid-area: intro;
+        max-width: 68ch;
+        margin: 14px 0;
     }
 }
 
 .profile-avatar {
-    display: inline-block;
-    margin-bottom: 8px;
-    border-radius: 50%;
-    background: #fff;
+    grid-area: photo;
+    align-self: center;
 
     img {
         display: block;
-        width: 148px;
-        height: 148px;
-        padding: 0;
-        border: 1px solid #e2e8f0;
-        object-fit: cover;
-        object-position: center;
-        border-radius: 50%;
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
     }
 }
 
-.profile-position,
-.profile-affiliation,
-.profile-location,
-.profile-email {
-    display: block;
-    margin: 0 0 3px !important;
-    line-height: 1.5;
-}
-
-.profile-position {
-    color: #334155;
-    font-size: 14.5px !important;
-    font-weight: 500;
-}
-
-.profile-affiliation {
-    color: #475569;
-    font-weight: 500;
-}
-
-.profile-location {
-    color: #64748b;
-    font-size: 12.5px !important;
-}
-
-.profile-email {
-    margin-top: 8px !important;
-    font-size: 13px;
-    overflow-wrap: anywhere;
+.profile-identity {
+    grid-area: identity;
+    align-self: end;
 }
 
 .profile-socials {
+    grid-area: socials;
     display: flex;
-    margin-top: 10px;
+    flex-wrap: wrap;
     align-items: center;
-    justify-content: center;
-    gap: 10px;
+    gap: 8px;
 
     a {
         display: inline-flex;
-        width: 30px;
-        height: 30px;
         align-items: center;
-        justify-content: center;
-        color: #475569 !important;
-        font-size: 16px;
+        gap: 7px;
+        padding: 4px 11px;
+        border: 1px solid #c6d5e4;
+        border-radius: 5px;
+        font-size: 13px;
+        font-weight: 600;
 
         &:hover {
-            color: #1d5bbf !important;
+            background: #f1f6fb;
+            border-color: #6186b4;
         }
     }
 }
@@ -310,7 +291,7 @@ html {
 .profile-content {
     width: 100%;
     min-width: 0;
-    padding: 38px 0 48px;
+    padding: 28px 0 48px;
 
     > section {
         scroll-margin-top: 76px;
@@ -319,8 +300,8 @@ html {
     > section > h2 {
         margin: 0 0 16px;
         color: #0f172a;
-        font-size: 18px;
-        font-weight: 600;
+        font-size: 22px;
+        font-weight: 700;
         line-height: 1.25;
         letter-spacing: -.015em;
 
@@ -353,11 +334,26 @@ html {
     }
 }
 
+#research p {
+    margin-bottom: 12px;
+}
+
 .research-list {
-    padding-left: 20px;
+    padding: 0;
+    list-style: none;
 
     li {
-        margin-bottom: 5px;
+        display: grid;
+        grid-template-columns: 228px minmax(0, 1fr);
+        column-gap: 20px;
+        align-items: baseline;
+        margin: 0;
+        padding: 7px 0;
+        border-top: 1px solid #e5ecf3;
+    }
+
+    strong {
+        font-size: 14px;
     }
 }
 
@@ -433,26 +429,44 @@ html {
 }
 
 .publication-media {
-    width: 210px;
+    position: relative;
+    width: 228px;
     max-width: 100%;
     flex-shrink: 0;
-    height: 126px;
-    padding: 4px;
-    border: 1px solid #e2e8f0;
-    border-radius: 4px;
-    background: #fff;
+    overflow: hidden;
+    border: 1px solid #d7e1eb;
+    border-radius: 6px;
+
+    &:focus-within {
+        outline: 2px solid #1d5bbf;
+        outline-offset: 2px;
+    }
+
+    img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
 }
 
 .publication-image-link {
     display: block;
-    height: 100%;
 }
 
-.publication-media img {
-    display: block;
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
+.venue-badge {
+    position: absolute;
+    top: 8px;
+    left: 0;
+    padding: 4px 10px;
+    color: #fff;
+    border-radius: 0 3px 3px 0;
+    background: #194c84;
+    pointer-events: none;
+    box-shadow: 0 2px 7px rgba(15, 23, 42, .2);
+    font-size: 10.5px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: .015em;
 }
 
 .publication-details {
@@ -477,22 +491,21 @@ html {
     line-height: 1.4;
 }
 
-.venue-tag--accepted {
-    color: #fff;
-    border: 0;
-    background: #1d5bbf;
-}
-
-.venue-tag--workshop {
-    color: #1e40af;
-    border: 1px solid #bfdbfe;
-    background: #eff6ff;
-}
-
 .venue-tag--preprint {
     color: #475569;
     border: 1px solid #cbd5e1;
     background: #f1f5f9;
+}
+
+@media screen and (max-width: 600px) {
+    .publication-row {
+        display: block;
+    }
+
+    .publication-media {
+        width: 100%;
+        margin-bottom: 14px;
+    }
 }
 
 .first-author-label {
@@ -579,28 +592,61 @@ html {
 }
 
 .detail-list {
+    --rail-x: 140px;
     margin-bottom: 24px !important;
     padding: 0;
     list-style: none;
 
     li {
+        position: relative;
         display: grid;
         margin: 0;
-        padding: 5px 0;
-        grid-template-columns: 132px minmax(0, 1fr);
-        gap: 14px;
+        padding: 8px 0;
+        grid-template-columns: 126px minmax(0, 1fr);
+        gap: 30px;
+
+        &:not(:last-child):after {
+            position: absolute;
+            top: 19px;
+            left: var(--rail-x);
+            width: 1px;
+            height: 100%;
+            content: "";
+            background: #79a8c8;
+        }
+
+        &:before {
+            position: absolute;
+            top: 15px;
+            left: calc(var(--rail-x) - 4px);
+            z-index: 1;
+            width: 9px;
+            height: 9px;
+            content: "";
+            border: 2px solid #fff;
+            border-radius: 50%;
+            background: #1978c8;
+            box-shadow: 0 0 0 1px #1978c8;
+        }
     }
 
-    span {
+    .detail-date {
         color: #64748b;
-        font-size: 12.5px;
+        font-size: 12px;
         font-weight: 500;
         font-variant-numeric: tabular-nums;
+        line-height: 1.65;
+        text-align: right;
+        white-space: nowrap;
     }
 
     div {
         min-width: 0;
         color: #334155;
+    }
+
+    .detail-institution {
+        color: #64748b;
     }
 }
 
@@ -624,43 +670,56 @@ html {
     }
 }
 
-@media screen and (max-width: 880px) {
-    .reference-wrapper {
+@media screen and (max-width: 680px) {
+    .minimal-profile-page #main {
+        padding: 0 20px;
+    }
+
+    .page__content .profile-header {
+        grid-template-columns: 88px minmax(0, 1fr);
+        grid-template-areas: "photo identity" "intro intro" "socials socials";
+        column-gap: 16px;
+        padding: 26px 0 24px;
+
+        h1 {
+            margin-bottom: 5px;
+            font-size: 29px;
+        }
+
+        .profile-intro {
+            margin: 16px 0 12px;
+        }
+    }
+
+    .research-list li {
         display: block;
+        padding: 9px 0;
+
+        strong {
+            display: block;
+        }
     }
 
-    .profile-header,
-    .profile-content {
-        position: static;
-        width: auto;
+    .news-list li {
+        grid-template-columns: 56px minmax(0, 1fr);
+        gap: 9px;
     }
 
-    .profile-header {
-        padding: 32px 0 28px;
-    }
+    .detail-list {
+        --rail-x: 116px;
 
-    .profile-content {
-        padding: 0 0 40px;
-    }
-}
+        li {
+            grid-template-columns: 104px minmax(0, 1fr);
+            gap: 26px;
+        }
 
-@media screen and (max-width: 600px) {
-    .publication-row {
-        display: block;
-    }
-
-    .publication-media {
-        margin-bottom: 14px;
+        .detail-date {
+            font-size: 11px;
+        }
     }
 
     .profile-footer {
         text-align: left;
-    }
-}
-
-@media print {
-    .profile-header {
-        position: static;
     }
 }
 

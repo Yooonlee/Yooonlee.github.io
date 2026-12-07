@@ -9,40 +9,36 @@ redirect_from:
   - /about.html
 ---
 
-<div class="reference-wrapper">
-  <header class="profile-header" aria-label="Profile">
-    <a class="profile-avatar" href="#about-me" aria-label="Go to About Me">
-      <img src="{{ '/images/profile.jpg' | relative_url }}" alt="Portrait of Kyeongyoon Lee">
-    </a>
+<header class="profile-header" id="about-me" aria-labelledby="profile-name">
+  <a class="profile-avatar" href="#about-me" aria-label="Go to About Me">
+    <img src="{{ site.author.avatar | relative_url }}" alt="Portrait of Kyeongyoon Lee" width="600" height="600">
+  </a>
+  <div class="profile-identity">
+    <h1 id="profile-name">{{ site.author.name }}</h1>
+    <p class="profile-position">M.S. Student, AIM Lab, Sungkyunkwan University (SKKU)</p>
+    <p class="profile-location">{{ site.author.location }}</p>
+  </div>
+  <p class="profile-intro">I study how multimodal language models use sound and vision to answer questions about video. I earned my bachelor’s degrees in Statistics and Computer Science at the University of Seoul.</p>
+  <nav class="profile-socials" aria-label="Contact links">
+    <a href="mailto:{{ site.author.email | escape }}" title="{{ site.author.email | escape }}"><i class="fas fa-envelope" aria-hidden="true"></i>Email</a>
+    <a href="https://github.com/{{ site.author.github | escape }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a>
+    {% assign scholar_url = site.author.googlescholar | strip %}
+    {% if scholar_url != empty %}<a href="{{ scholar_url | escape }}"><i class="fas fa-graduation-cap" aria-hidden="true"></i>Google Scholar</a>{% endif %}
+    {% assign linkedin_url = site.author.linkedin | strip %}
+    {% if linkedin_url != empty %}<a href="{{ linkedin_url | escape }}"><i class="fab fa-linkedin" aria-hidden="true"></i>LinkedIn</a>{% endif %}
+  </nav>
+</header>
 
-    <h1>Kyeongyoon Lee</h1>
-    <p class="profile-position">M.S. Student</p>
-    <p class="profile-affiliation">AIM Lab, SKKU</p>
-    <p class="profile-location">Seoul, South Korea</p>
-    <a class="profile-email" href="mailto:lky3685@skku.edu">lky3685@skku.edu</a>
-
-    <nav class="profile-socials" aria-label="Contact links">
-      <a href="mailto:lky3685@skku.edu" aria-label="Email Kyeongyoon Lee"><i class="fas fa-envelope" aria-hidden="true"></i></a>
-      <a href="https://github.com/Yooonlee" target="_blank" rel="noopener noreferrer" aria-label="Kyeongyoon Lee on GitHub"><i class="fab fa-github" aria-hidden="true"></i></a>
-    </nav>
-  </header>
-
-  <div class="profile-content">
-    <section id="about-me">
-      <h2>About Me</h2>
-      <p>I am <strong>Kyeongyoon Lee</strong>, an M.S. student at <strong>AIM Lab, Sungkyunkwan University (SKKU)</strong>. I received my bachelor’s degrees in Statistics and Computer Science from the University of Seoul. My research explores how multimodal AI systems can listen, see, and reason more efficiently.</p>
-    </section>
-
-    <hr>
-
+<div class="profile-content">
     <section id="research">
-      <h2>Research Direction</h2>
-      <p>I am interested in capable and efficient multimodal models that understand long and dynamic real-world contexts.</p>
-      <p>My research interests include:</p>
+      <h2>Research Interests</h2>
+      <p>I study which details a model needs to keep when it has hours of video to search or only a small device to run on.</p>
       <ul class="research-list">
-        <li><strong>Multimodal Models</strong> for joint reasoning across audio, vision, and language.</li>
-        <li><strong>Token Compression</strong> for reducing computation and memory while preserving useful evidence.</li>
-        <li><strong>Video Understanding</strong> through temporal representations and memory mechanisms.</li>
+        <li><strong>Audio-visual LLMs</strong><span>Link what a model hears to what it sees, even when the cues occur at different times.</span></li>
+        <li><strong>Token compression</strong><span>Use the question to select which audio and video tokens survive pruning.</span></li>
+        <li><strong>Long-video understanding</strong><span>Retrieve the moment that answers a question from a long recording.</span></li>
+        <li><strong>Vision-Language-Action (VLA)</strong><span>Test how an object’s position changes the action a model predicts for a given instruction.</span></li>
+        <li><strong>On-device inference</strong><span>Measure how compression affects latency, peak memory, and answer quality.</span></li>
       </ul>
     </section>
 
@@ -71,9 +67,10 @@ redirect_from:
                 <a class="publication-image-link" href="https://aim-skku.github.io/OmniMAC/" target="_blank" rel="noopener noreferrer" aria-label="Open the OmniMAC project page">
                   <img src="{{ '/images/publications/omnimac-overview.png' | relative_url }}" alt="OmniMAC overview: question-conditioned state-space scanning over interleaved audio-visual tokens" loading="lazy">
                 </a>
+                <span class="venue-badge">arXiv 2026</span>
               </div>
               <div class="publication-details">
-                <div class="publication-meta"><span class="venue-tag venue-tag--preprint">arXiv 2026</span><span class="first-author-label">First author</span></div>
+                <div class="publication-meta"><span class="first-author-label">First author</span></div>
                 <h3 class="paper-title"><a href="https://aim-skku.github.io/OmniMAC/" target="_blank" rel="noopener noreferrer">Extreme Omnimodal Video Token Reduction via State-Space Scanning</a></h3>
                 <p class="paper-authors"><span class="author-highlight"><strong>Kyeongyoon Lee</strong></span>, Soyun Choi, Jaehyuk Yeon, Aecheon Jung, Josep Marques, Youngeun Kim, Sungeun Hong</p>
                 <p class="paper-venue"><em>arXiv preprint, 2026.</em></p>
@@ -91,9 +88,10 @@ redirect_from:
                 <a class="publication-image-link" href="https://aim-skku.github.io/A-PACK/" target="_blank" rel="noopener noreferrer" aria-label="Open the A-PACK project page">
                   <img src="{{ '/images/publications/a-pack-teaser.png' | relative_url }}" alt="A-PACK deferred audio pruning and local audio-visual dynamics overview" loading="lazy">
                 </a>
+                <span class="venue-badge">AAAI 2027</span>
               </div>
               <div class="publication-details">
-                <div class="publication-meta"><span class="venue-tag venue-tag--accepted">AAAI 2027</span><span class="first-author-label">First author</span></div>
+                <div class="publication-meta"><span class="first-author-label">First author</span></div>
                 <h3 class="paper-title"><a href="https://aim-skku.github.io/A-PACK/" target="_blank" rel="noopener noreferrer">Deferred Audio Pruning with Local Audio-Visual Dynamics for Omni-Modal Token Compression</a></h3>
                 <p class="paper-authors"><span class="author-highlight"><strong>Kyeongyoon Lee</strong></span>, Hongyeob Kim, Youngeun Kim, Sungeun Hong</p>
                 <p class="paper-venue"><em>AAAI Conference on Artificial Intelligence <strong>(AAAI)</strong>, 2027.</em></p>
@@ -112,9 +110,9 @@ redirect_from:
                 <a class="publication-image-link" href="https://openreview.net/forum?id=zUbZRx1YeP" target="_blank" rel="noopener noreferrer" aria-label="Open Spatio-Temporal Audio Language Modeling for Dynamic Sound Sources on OpenReview">
                   <img src="{{ '/images/publications/st-audiolm-figure1.png' | relative_url }}" alt="Figure 1 overview of the ST-Audio Encoder and ST-AudioLM">
                 </a>
+                <span class="venue-badge">EMNLP 2026</span>
               </div>
               <div class="publication-details">
-                <div class="publication-meta"><span class="venue-tag venue-tag--accepted">EMNLP 2026</span></div>
                 <h3 class="paper-title"><a href="https://openreview.net/forum?id=zUbZRx1YeP" target="_blank" rel="noopener noreferrer">Spatio-Temporal Audio Language Modeling for Dynamic Sound Sources</a></h3>
                 <p class="paper-authors">Oh Hyun-Bin, Kazuki Shimada, Yuhta Takida, Kim Sung-Bin, Toshimitsu Uesaka, Takashi Shibuya, <span class="author-highlight"><strong>Kyeongyoon Lee</strong></span>, Tae-Hyun Oh, Yuki Mitsufuji</p>
                 <p class="paper-venue"><em>Empirical Methods in Natural Language Processing <strong>(EMNLP)</strong>, 2026. Main Conference.</em></p>
@@ -131,9 +129,10 @@ redirect_from:
                 <a class="publication-image-link" href="{{ '/files/publications/hierarchical-multimodal-memory-kdd2026.pdf' | relative_url }}" aria-label="Open Hierarchical Multimodal Memory for Training-Free Video Moment Retrieval PDF">
                   <img src="{{ '/images/hmma-kdd2026-workshop.png' | relative_url }}" alt="Hierarchical Multimodal Memory architecture overview" loading="lazy">
                 </a>
+                <span class="venue-badge">KDD 2026 Workshop</span>
               </div>
               <div class="publication-details">
-                <div class="publication-meta"><span class="venue-tag venue-tag--workshop">KDD 2026 Workshop</span><span class="first-author-label">First author</span></div>
+                <div class="publication-meta"><span class="first-author-label">First author</span></div>
                 <h3 class="paper-title"><a href="{{ '/files/publications/hierarchical-multimodal-memory-kdd2026.pdf' | relative_url }}">Hierarchical Multimodal Memory for Training-Free Video Moment Retrieval</a></h3>
                 <p class="paper-authors"><span class="author-highlight"><strong>Kyeongyoon Lee</strong></span>, Hongyeob Kim, Sungeun Hong</p>
                 <p class="paper-venue"><em>RespMultimodal’26: Responsible Multimodal Foundation Models for Knowledge Discovery, <strong>KDD 2026 Workshop</strong>.</em></p>
@@ -202,17 +201,17 @@ redirect_from:
 
       <h3>Education</h3>
       <ul class="detail-list">
-        <li><span>2026.02 — Present</span><div><strong>M.S. in Immersive Media Engineering</strong>, AIM Lab, Sungkyunkwan University (SKKU)</div></li>
-        <li><span>2018.03 — 2024.08</span><div><strong>B.S. in Statistics &amp; B.E. in Computer Science</strong>, University of Seoul (UOS)</div></li>
+        <li><span class="detail-date">2026.02 — Present</span><div><strong>M.S. in Immersive Media Engineering</strong><span class="detail-institution">, AIM Lab, Sungkyunkwan University (SKKU)</span></div></li>
+        <li><span class="detail-date">2018.03 — 2024.08</span><div><strong>B.S. in Statistics &amp; B.E. in Computer Science</strong><span class="detail-institution">, University of Seoul (UOS)</span></div></li>
       </ul>
 
       <h3>Experience</h3>
       <ul class="detail-list">
-        <li><span>2025.09 — 2026.02</span><div><strong>Lab Intern</strong>, Department of Immersive Media Engineering, SKKU</div></li>
-        <li><span>2025.03 — 2025.06</span><div><strong>Undergraduate Research Program</strong>, KAIST School of Computing · Prof. Oh Tae-Hyun</div></li>
-        <li><span>2024.01 — 2025.03</span><div><strong>Loan Comparison Platform Team</strong>, Nonghyup Bank</div></li>
-        <li><span>2023.06 — 2023.12</span><div><strong>Undergraduate Research Intern</strong>, Time-series TFT ML, Department of Statistics, UOS</div></li>
-        <li><span>2023.01 — 2023.04</span><div><strong>DataHub Intern</strong>, Humax Mobility</div></li>
+        <li><span class="detail-date">2025.09 — 2026.02</span><div><strong>Lab Intern</strong><span class="detail-institution">, Department of Immersive Media Engineering, SKKU</span></div></li>
+        <li><span class="detail-date">2025.03 — 2025.06</span><div><strong>Undergraduate Research Program</strong><span class="detail-institution">, KAIST School of Computing · Prof. Oh Tae-Hyun</span></div></li>
+        <li><span class="detail-date">2024.01 — 2025.03</span><div><strong>Loan Comparison Platform Team</strong><span class="detail-institution">, Nonghyup Bank</span></div></li>
+        <li><span class="detail-date">2023.06 — 2023.12</span><div><strong>Undergraduate Research Intern</strong><span class="detail-institution">, Time-series TFT ML, Department of Statistics, UOS</span></div></li>
+        <li><span class="detail-date">2023.01 — 2023.04</span><div><strong>DataHub Intern</strong><span class="detail-institution">, Humax Mobility</span></div></li>
       </ul>
     </section>
 
@@ -231,5 +230,4 @@ redirect_from:
     <footer class="profile-footer">
       <p>Powered by Jekyll. Design adapted from the Minimal Light academic portfolio style.</p>
     </footer>
-  </div>
 </div>
