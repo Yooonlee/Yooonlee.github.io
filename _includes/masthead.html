@@ -1,16 +1,58 @@
 <div class="masthead">
-  <div class="masthead__inner-wrap">
-    <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button><div class="navicon"></div></button>
-        <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="{{ '/' | relative_url }}" aria-label="Go to homepage"><span class="brand-mark">Y</span>{{ site.title }}</a></li>
+  <div id="site-nav" class="masthead__inner-wrap site-top-nav">
+    <a class="site-wordmark" href="{{ '/' | relative_url }}" aria-label="Go to homepage">{{ site.title }}</a>
+    <nav class="site-navigation" aria-label="Primary navigation">
+      <ul class="site-nav-links">
+        {% for link in site.data.navigation.main %}
+          <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+    <details class="site-nav-disclosure">
+      <summary aria-label="Open navigation menu"><span class="navicon" aria-hidden="true"></span></summary>
+      <nav aria-label="Mobile navigation">
+        <ul>
           {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
+            <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
           {% endfor %}
         </ul>
-        <ul class="hidden-links hidden"></ul>
       </nav>
-    </div>
+    </details>
   </div>
 </div>
+
+<script>
+  (function () {
+    var masthead = document.querySelector('.site-top-nav');
+    var disclosure = masthead.querySelector('.site-nav-disclosure');
+    var links = masthead.querySelectorAll('a[href*="#"]');
+
+    function setCurrentLink(hash) {
+      Array.prototype.forEach.call(links, function (link) {
+        var isCurrent = new URL(link.href, window.location.href).hash === hash;
+        if (isCurrent) {
+          link.setAttribute('aria-current', 'location');
+        } else {
+          link.removeAttribute('aria-current');
+        }
+      });
+    }
+
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest('a[href*="#"]');
+      if (!link) return;
+
+      var url = new URL(link.href, window.location.href);
+      var isSamePage = url.origin === window.location.origin && url.pathname === window.location.pathname;
+      if (!isSamePage || !url.hash || !document.querySelector(url.hash)) return;
+
+      event.stopImmediatePropagation();
+      disclosure.removeAttribute('open');
+    }, true);
+
+    setCurrentLink(window.location.hash || '#about-me');
+    window.addEventListener('hashchange', function () {
+      setCurrentLink(window.location.hash || '#about-me');
+    });
+  }());
+</script>

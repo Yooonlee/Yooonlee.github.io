@@ -3,8 +3,8 @@ main:
   - title: "About"
     url: "/#about-me"
 
-  - title: "Research"
-    url: "/#research"
+  - title: "News"
+    url: "/#news"
 
   - title: "Publications"
     url: "/#publications"
@@ -14,3 +14,6 @@ main:
 
   - title: "Background"
     url: "/#background"
+
+  - title: "Honors"
+    url: "/#honors"
