@@ -32,7 +32,7 @@ redirect_from:
 <div class="profile-content">
     <section id="research">
       <h2>Research Interests</h2>
-      <p>I study which details a model needs to keep when it has hours of video to search or only a small device to run on.</p>
+      <p>I study efficient multimodal models that see, hear, and act, keeping the details that matter even for long videos and small devices.</p>
       <ul class="research-list">
         <li><strong>Audio-visual LLMs</strong><span>Link what a model hears to what it sees, even when the cues occur at different times.</span></li>
         <li><strong>Token compression</strong><span>Use the question to select which audio and video tokens survive pruning.</span></li>
@@ -171,7 +171,7 @@ redirect_from:
                 <h3 class="paper-title">Multimodal AI-based Analysis and Summarization of Key Media Information</h3>
                 <p class="paper-venue"><em>Jul. 2025 – Nov. 2025</em></p>
                 <p class="paper-authors">Funded by Electronics and Telecommunications Research Institute (ETRI)</p>
-                <p class="paper-summary">Integrated video, audio, and speech along the timeline to structure a video hierarchically into scene- and event-level units with a multimodal caption for each node, and built a retrieval system that returns a subgraph of only the segments semantically matching a user's keyword or sentence query.</p>
+                <p class="paper-summary">Structured videos into hierarchical scene- and event-level graphs using video, audio, and speech, enabling query-based retrieval of relevant segments.</p>
               </div>
             </div>
           </li>
