@@ -36,8 +36,8 @@ redirect_from:
       <ul class="research-list">
         <li><strong>Audio-visual LLMs</strong><span>Link what a model hears to what it sees, even when the cues occur at different times.</span></li>
         <li><strong>Token compression</strong><span>Use the question to select which audio and video tokens survive pruning.</span></li>
-        <li><strong>Long-video understanding</strong><span>Retrieve the moment that answers a question from a long recording.</span></li>
-        <li><strong>Vision-Language-Action (VLA)</strong><span>Test how an object’s position changes the action a model predicts for a given instruction.</span></li>
+        <li><strong>Long-video understanding</strong><span>Follow events and context across long videos to answer questions about them.</span></li>
+        <li><strong>Vision-Language-Action (VLA)</strong><span>Connect visual scenes and language instructions to the actions a robot takes.</span></li>
         <li><strong>On-device inference</strong><span>Measure how compression affects latency, peak memory, and answer quality.</span></li>
       </ul>
     </section>
