@@ -77,6 +77,7 @@ redirect_from:
                 <p class="paper-summary"><strong>TL;DR</strong> Compresses audio-visual tokens before the LLM with one question-conditioned selective state-space scan over the interleaved stream, scoring tokens by relevance to the question without distance decay.</p>
                 <div class="paper-links">
                   <a href="https://aim-skku.github.io/OmniMAC/" target="_blank" rel="noopener noreferrer">Project Page</a>
+                  <a href="https://arxiv.org/abs/2612.19130" target="_blank" rel="noopener noreferrer">arXiv</a>
                 </div>
               </div>
             </div>
