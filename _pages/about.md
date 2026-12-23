@@ -108,17 +108,18 @@ redirect_from:
           <li class="publication-entry">
             <div class="publication-row">
               <div class="publication-media">
-                <a class="publication-image-link" href="https://openreview.net/forum?id=zUbZRx1YeP" target="_blank" rel="noopener noreferrer" aria-label="Open Spatio-Temporal Audio Language Modeling for Dynamic Sound Sources on OpenReview">
+                <a class="publication-image-link" href="https://st-audiolm.github.io/" target="_blank" rel="noopener noreferrer" aria-label="Open the ST-AudioLM project page">
                   <img src="{{ '/images/publications/st-audiolm-figure1.png' | relative_url }}" alt="Figure 1 overview of the ST-Audio Encoder and ST-AudioLM">
                 </a>
                 <span class="venue-badge">EMNLP 2026</span>
               </div>
               <div class="publication-details">
-                <h3 class="paper-title"><a href="https://openreview.net/forum?id=zUbZRx1YeP" target="_blank" rel="noopener noreferrer">Spatio-Temporal Audio Language Modeling for Dynamic Sound Sources</a></h3>
+                <h3 class="paper-title"><a href="https://st-audiolm.github.io/" target="_blank" rel="noopener noreferrer">Spatio-Temporal Audio Language Modeling for Dynamic Sound Sources</a></h3>
                 <p class="paper-authors">Oh Hyun-Bin, Kazuki Shimada, Yuhta Takida, Kim Sung-Bin, Toshimitsu Uesaka, Takashi Shibuya, <span class="author-highlight"><strong>Kyeongyoon Lee</strong></span>, Tae-Hyun Oh, Yuki Mitsufuji</p>
                 <p class="paper-venue"><em>Empirical Methods in Natural Language Processing <strong>(EMNLP)</strong>, 2026. Main Conference.</em></p>
                 <div class="paper-links">
-                  <a href="https://openreview.net/forum?id=zUbZRx1YeP" target="_blank" rel="noopener noreferrer">OpenReview</a>
+                  <a href="https://st-audiolm.github.io/" target="_blank" rel="noopener noreferrer">Project Page</a>
+                  <a href="https://arxiv.org/abs/2606.14141" target="_blank" rel="noopener noreferrer">arXiv</a>
                 </div>
               </div>
             </div>
