@@ -227,8 +227,4 @@ redirect_from:
         <li>KSC 2023 Undergraduate Division Encouragement Award</li>
       </ul>
     </section>
-
-    <footer class="profile-footer">
-      <p>Powered by Jekyll. Design adapted from the Minimal Light academic portfolio style.</p>
-    </footer>
 </div>
