@@ -117,6 +117,7 @@ redirect_from:
                 <h3 class="paper-title"><a href="https://st-audiolm.github.io/" target="_blank" rel="noopener noreferrer">Spatio-Temporal Audio Language Modeling for Dynamic Sound Sources</a></h3>
                 <p class="paper-authors">Oh Hyun-Bin, Kazuki Shimada, Yuhta Takida, Kim Sung-Bin, Toshimitsu Uesaka, Takashi Shibuya, <span class="author-highlight"><strong>Kyeongyoon Lee</strong></span>, Tae-Hyun Oh, Yuki Mitsufuji</p>
                 <p class="paper-venue"><em>Empirical Methods in Natural Language Processing <strong>(EMNLP)</strong>, 2026. Main Conference.</em></p>
+                <p class="paper-summary"><strong>TL;DR</strong> Encodes first-order ambisonic audio into semantic and time-resolved trajectory tokens for an LLM to reason about what is sounding, where it is, and how it moves, and introduces ST-AudioQA, a benchmark of static and moving sources.</p>
                 <div class="paper-links">
                   <a href="https://st-audiolm.github.io/" target="_blank" rel="noopener noreferrer">Project Page</a>
                   <a href="https://arxiv.org/abs/2606.14141" target="_blank" rel="noopener noreferrer">arXiv</a>
