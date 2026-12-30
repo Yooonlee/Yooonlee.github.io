@@ -64,6 +64,27 @@ redirect_from:
           <li class="publication-entry is-first-author">
             <div class="publication-row">
               <div class="publication-media">
+                <a class="publication-image-link" href="https://arxiv.org/abs/2612.42553" target="_blank" rel="noopener noreferrer" aria-label="Open the token pruning energy paper on arXiv">
+                  <img src="{{ '/images/publications/token-pruning-energy.png' | relative_url }}" alt="Time per question versus GPU power: pruning uses less energy, while 4-bit quantization alone is slower and uses more" loading="lazy">
+                </a>
+                <span class="venue-badge">arXiv 2026</span>
+              </div>
+              <div class="publication-details">
+                <div class="publication-meta"><span class="first-author-label">First author</span></div>
+                <h3 class="paper-title"><a href="https://arxiv.org/abs/2612.42553" target="_blank" rel="noopener noreferrer">Faster Is Not Always Greener: Energy of Token Pruning in Omni-Modal LLMs</a></h3>
+                <p class="paper-authors"><span class="author-highlight"><strong>Kyeongyoon Lee</strong></span>, Soohwan So, Sungeun Hong</p>
+                <p class="paper-venue"><em>arXiv preprint, 2026.</em></p>
+                <p class="paper-summary"><strong>TL;DR</strong> Measures GPU energy per correct answer for token pruning in an omni-modal LLM and shows that the fastest configuration is not the most energy-efficient.</p>
+                <div class="paper-links">
+                  <a href="https://arxiv.org/abs/2612.42553" target="_blank" rel="noopener noreferrer">arXiv</a>
+                </div>
+              </div>
+            </div>
+          </li>
+
+          <li class="publication-entry is-first-author">
+            <div class="publication-row">
+              <div class="publication-media">
                 <a class="publication-image-link" href="https://aim-skku.github.io/OmniMAC/" target="_blank" rel="noopener noreferrer" aria-label="Open the OmniMAC project page">
                   <img src="{{ '/images/publications/omnimac-overview.png' | relative_url }}" alt="OmniMAC overview: question-conditioned state-space scanning over interleaved audio-visual tokens" loading="lazy">
                 </a>
